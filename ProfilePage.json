@@ -1,0 +1,31 @@
+{
+    "children":{
+        "index":[
+            {
+                "type":"CCLayer",
+                "index":0,
+                "attributes":{
+                	"visible":true,
+                	"scale":0.8
+                },
+                "children":{
+                    "node":{
+                        "background":{
+                            "attributes": {
+                                "visible":true
+                            }
+                        },
+                        "GJCommentListLayer":{
+                        	"attributes":{
+                        		"anchor-point":{
+                        			"x":0,
+                        			"y":0
+                        		}
+                        	}
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}
