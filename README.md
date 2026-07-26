@@ -18,17 +18,19 @@ The project abandoned on October 7, 2024 and being revived on April 06, 2026.
 - and more...
 
 # Mod Dependecies
-# Highly Required!
+Highly Required!
 - Geode (ofc)
 - Texture Loader
 - Happy Texture (for custom ui placement and replacing icons/sprite)
 - Texture Pack Workshop (for downloading direct on gd)
-# Optional
+
+Optional
 - Transparent List
 - Level Thumbnails
 - Settings+
 - Overcharged Main Levels
-# Not Recommended (otherwise will clash with Futura UI custom json)
+
+Not Recommended (otherwise will clash with Futura UI custom json)
 - Overcharged Main Menu
 
 # Futura UI - Team (that work on)
